@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T13:45:28.680510+03:00",
+  "generated_at": "2026-11-29T14:45:28.642384+03:00",
   "stations": {
     "avomeri": {
       "label": "Suomenlahti (avomeri)",
       "lat": 59.973,
       "lon": 25.602,
       "status": "ok",
-      "fetched_at": "2026-11-29T13:45:28.680510+03:00",
+      "fetched_at": "2026-11-29T14:45:28.642384+03:00",
       "observations": [
         {
           "time": "2026-11-29T05:00:00+03:00",
@@ -65,11 +65,11 @@
           "sea_temp_c": 7.6
         },
         {
-          "time": "2026-11-29T11:30:00+03:00",
-          "height_m": 1.9,
-          "period_s": 6.7,
+          "time": "2026-11-29T12:00:00+03:00",
+          "height_m": 2.0,
+          "period_s": 6.5,
           "dir_compass": "WSW",
-          "dir_deg": 244,
+          "dir_deg": 243,
           "sea_temp_c": 7.5
         }
       ]
@@ -79,23 +79,15 @@
       "lat": 60.1233,
       "lon": 24.9725,
       "status": "ok",
-      "fetched_at": "2026-11-29T13:45:28.680510+03:00",
+      "fetched_at": "2026-11-29T14:45:28.642384+03:00",
       "observations": [
-        {
-          "time": "2026-11-29T05:00:00+03:00",
-          "height_m": 0.5,
-          "period_s": 5.7,
-          "dir_compass": "S",
-          "dir_deg": 189,
-          "sea_temp_c": 5.1
-        },
         {
           "time": "2026-11-29T06:00:00+03:00",
           "height_m": 0.5,
           "period_s": 5.7,
           "dir_compass": "S",
           "dir_deg": 191,
-          "sea_temp_c": 5.1
+          "sea_temp_c": 5.2
         },
         {
           "time": "2026-11-29T07:00:00+03:00",
@@ -135,15 +127,23 @@
           "period_s": 4.4,
           "dir_compass": "SSW",
           "dir_deg": 202,
-          "sea_temp_c": 5.2
+          "sea_temp_c": 5.3
         },
         {
-          "time": "2026-11-29T11:30:00+03:00",
+          "time": "2026-11-29T12:00:00+03:00",
           "height_m": 0.9,
-          "period_s": 6.1,
+          "period_s": 5.0,
           "dir_compass": "SSW",
-          "dir_deg": 192,
-          "sea_temp_c": 6.0
+          "dir_deg": 197,
+          "sea_temp_c": 5.3
+        },
+        {
+          "time": "2026-11-29T12:30:00+03:00",
+          "height_m": 1.0,
+          "period_s": 4.4,
+          "dir_compass": "SSW",
+          "dir_deg": 205,
+          "sea_temp_c": 5.9
         }
       ]
     }
