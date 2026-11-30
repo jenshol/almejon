@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T00:00:49.839736+03:00",
+  "generated_at": "2026-12-01T00:15:29.290337+03:00",
   "stations": {
     "avomeri": {
       "label": "Suomenlahti (avomeri)",
       "lat": 59.973,
       "lon": 25.602,
       "status": "ok",
-      "fetched_at": "2026-12-01T00:00:49.839736+03:00",
+      "fetched_at": "2026-12-01T00:15:29.290337+03:00",
       "observations": [
         {
           "time": "2026-11-30T15:00:00+03:00",
@@ -65,11 +65,11 @@
           "sea_temp_c": 7.4
         },
         {
-          "time": "2026-11-30T21:30:00+03:00",
-          "height_m": 2.6,
+          "time": "2026-11-30T22:00:00+03:00",
+          "height_m": 2.3,
           "period_s": 7.4,
           "dir_compass": "WSW",
-          "dir_deg": 244,
+          "dir_deg": 247,
           "sea_temp_c": 7.7
         }
       ]
@@ -79,7 +79,7 @@
       "lat": 60.1233,
       "lon": 24.9725,
       "status": "ok",
-      "fetched_at": "2026-12-01T00:00:49.839736+03:00",
+      "fetched_at": "2026-12-01T00:15:29.290337+03:00",
       "observations": [
         {
           "time": "2026-11-30T15:00:00+03:00",
@@ -119,7 +119,7 @@
           "period_s": 4.6,
           "dir_compass": "S",
           "dir_deg": 185,
-          "sea_temp_c": 5.8
+          "sea_temp_c": 5.7
         },
         {
           "time": "2026-11-30T20:00:00+03:00",
@@ -127,7 +127,7 @@
           "period_s": 4.9,
           "dir_compass": "S",
           "dir_deg": 189,
-          "sea_temp_c": 5.8
+          "sea_temp_c": 5.7
         },
         {
           "time": "2026-11-30T21:00:00+03:00",
@@ -135,14 +135,14 @@
           "period_s": 4.9,
           "dir_compass": "SSW",
           "dir_deg": 194,
-          "sea_temp_c": 5.8
+          "sea_temp_c": 5.7
         },
         {
-          "time": "2026-11-30T21:30:00+03:00",
+          "time": "2026-11-30T22:00:00+03:00",
           "height_m": 0.8,
           "period_s": 4.7,
           "dir_compass": "S",
-          "dir_deg": 184,
+          "dir_deg": 185,
           "sea_temp_c": 5.7
         }
       ]
