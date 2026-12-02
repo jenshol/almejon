@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T03:00:54.365665+03:00",
+  "generated_at": "2026-12-02T03:15:30.759864+03:00",
   "stations": {
     "avomeri": {
       "label": "Suomenlahti (avomeri)",
       "lat": 59.973,
       "lon": 25.602,
       "status": "ok",
-      "fetched_at": "2026-12-02T03:00:54.365665+03:00",
+      "fetched_at": "2026-12-02T03:15:30.759864+03:00",
       "observations": [
         {
           "time": "2026-12-01T18:00:00+03:00",
@@ -65,9 +65,9 @@
           "sea_temp_c": 7.7
         },
         {
-          "time": "2026-12-02T00:30:00+03:00",
-          "height_m": 2.0,
-          "period_s": 5.6,
+          "time": "2026-12-02T01:00:00+03:00",
+          "height_m": 1.9,
+          "period_s": 6.5,
           "dir_compass": "WSW",
           "dir_deg": 242,
           "sea_temp_c": 7.7
@@ -79,7 +79,7 @@
       "lat": 60.1233,
       "lon": 24.9725,
       "status": "ok",
-      "fetched_at": "2026-12-02T03:00:54.365665+03:00",
+      "fetched_at": "2026-12-02T03:15:30.759864+03:00",
       "observations": [
         {
           "time": "2026-12-01T18:00:00+03:00",
@@ -95,7 +95,7 @@
           "period_s": 5.4,
           "dir_compass": "SSW",
           "dir_deg": 194,
-          "sea_temp_c": 5.7
+          "sea_temp_c": 5.8
         },
         {
           "time": "2026-12-01T20:00:00+03:00",
@@ -103,7 +103,7 @@
           "period_s": 4.9,
           "dir_compass": "SSW",
           "dir_deg": 193,
-          "sea_temp_c": 5.7
+          "sea_temp_c": 5.8
         },
         {
           "time": "2026-12-01T21:00:00+03:00",
@@ -138,12 +138,12 @@
           "sea_temp_c": 5.8
         },
         {
-          "time": "2026-12-02T00:30:00+03:00",
+          "time": "2026-12-02T01:00:00+03:00",
           "height_m": 0.7,
-          "period_s": 4.0,
-          "dir_compass": "SSW",
-          "dir_deg": 195,
-          "sea_temp_c": 5.4
+          "period_s": 3.8,
+          "dir_compass": "S",
+          "dir_deg": 190,
+          "sea_temp_c": 5.5
         }
       ]
     }
