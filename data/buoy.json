@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T21:00:52.183442+03:00",
+  "generated_at": "2026-12-08T21:15:29.345959+03:00",
   "stations": {
     "avomeri": {
       "label": "Suomenlahti (avomeri)",
       "lat": 59.973,
       "lon": 25.602,
       "status": "ok",
-      "fetched_at": "2026-12-08T21:00:52.183442+03:00",
+      "fetched_at": "2026-12-08T21:15:29.345959+03:00",
       "observations": [
         {
           "time": "2026-12-08T12:00:00+03:00",
@@ -62,14 +62,14 @@
           "period_s": 3.6,
           "dir_compass": "NW",
           "dir_deg": 306,
-          "sea_temp_c": 7.3
+          "sea_temp_c": 7.2
         },
         {
-          "time": "2026-12-08T18:30:00+03:00",
+          "time": "2026-12-08T19:00:00+03:00",
           "height_m": 1.0,
-          "period_s": 3.7,
-          "dir_compass": "WNW",
-          "dir_deg": 295,
+          "period_s": 3.3,
+          "dir_compass": "NNW",
+          "dir_deg": 327,
           "sea_temp_c": 7.2
         }
       ]
@@ -79,7 +79,7 @@
       "lat": 60.1233,
       "lon": 24.9725,
       "status": "ok",
-      "fetched_at": "2026-12-08T21:00:52.183442+03:00",
+      "fetched_at": "2026-12-08T21:15:29.345959+03:00",
       "observations": [
         {
           "time": "2026-12-08T12:00:00+03:00",
@@ -111,7 +111,7 @@
           "period_s": 1.8,
           "dir_compass": "NW",
           "dir_deg": 311,
-          "sea_temp_c": 5.4
+          "sea_temp_c": 5.3
         },
         {
           "time": "2026-12-08T16:00:00+03:00",
@@ -127,7 +127,7 @@
           "period_s": 1.7,
           "dir_compass": "NW",
           "dir_deg": 308,
-          "sea_temp_c": 5.4
+          "sea_temp_c": 5.3
         },
         {
           "time": "2026-12-08T18:00:00+03:00",
@@ -138,11 +138,11 @@
           "sea_temp_c": 5.3
         },
         {
-          "time": "2026-12-08T18:30:00+03:00",
+          "time": "2026-12-08T19:00:00+03:00",
           "height_m": 0.3,
-          "period_s": 1.8,
-          "dir_compass": "NW",
-          "dir_deg": 326,
+          "period_s": 1.9,
+          "dir_compass": "NNW",
+          "dir_deg": 337,
           "sea_temp_c": 5.5
         }
       ]
