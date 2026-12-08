@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T17:00:51.214972+03:00",
+  "generated_at": "2026-12-08T17:15:33.620990+03:00",
   "stations": {
     "avomeri": {
       "label": "Suomenlahti (avomeri)",
       "lat": 59.973,
       "lon": 25.602,
       "status": "ok",
-      "fetched_at": "2026-12-08T17:00:51.214972+03:00",
+      "fetched_at": "2026-12-08T17:15:33.620990+03:00",
       "observations": [
         {
           "time": "2026-12-08T08:00:00+03:00",
@@ -65,11 +65,11 @@
           "sea_temp_c": 7.3
         },
         {
-          "time": "2026-12-08T14:30:00+03:00",
+          "time": "2026-12-08T15:00:00+03:00",
           "height_m": 1.1,
-          "period_s": 7.4,
-          "dir_compass": "WSW",
-          "dir_deg": 252,
+          "period_s": 3.9,
+          "dir_compass": "WNW",
+          "dir_deg": 286,
           "sea_temp_c": 7.2
         }
       ]
@@ -79,7 +79,7 @@
       "lat": 60.1233,
       "lon": 24.9725,
       "status": "ok",
-      "fetched_at": "2026-12-08T17:00:51.214972+03:00",
+      "fetched_at": "2026-12-08T17:15:33.620990+03:00",
       "observations": [
         {
           "time": "2026-12-08T08:00:00+03:00",
@@ -87,7 +87,7 @@
           "period_s": 7.7,
           "dir_compass": "SSE",
           "dir_deg": 165,
-          "sea_temp_c": 5.2
+          "sea_temp_c": 5.3
         },
         {
           "time": "2026-12-08T09:00:00+03:00",
@@ -103,7 +103,7 @@
           "period_s": 1.8,
           "dir_compass": "NW",
           "dir_deg": 306,
-          "sea_temp_c": 5.2
+          "sea_temp_c": 5.3
         },
         {
           "time": "2026-12-08T11:00:00+03:00",
@@ -119,7 +119,7 @@
           "period_s": 1.8,
           "dir_compass": "NW",
           "dir_deg": 308,
-          "sea_temp_c": 5.3
+          "sea_temp_c": 5.2
         },
         {
           "time": "2026-12-08T13:00:00+03:00",
@@ -135,14 +135,14 @@
           "period_s": 7.7,
           "dir_compass": "S",
           "dir_deg": 183,
-          "sea_temp_c": 5.3
+          "sea_temp_c": 5.2
         },
         {
-          "time": "2026-12-08T14:30:00+03:00",
+          "time": "2026-12-08T15:00:00+03:00",
           "height_m": 0.3,
-          "period_s": 1.7,
+          "period_s": 1.8,
           "dir_compass": "NW",
-          "dir_deg": 310,
+          "dir_deg": 311,
           "sea_temp_c": 5.6
         }
       ]
