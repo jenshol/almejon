@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T22:00:49.492618+03:00",
+  "generated_at": "2026-12-15T22:15:27.571630+03:00",
   "stations": {
     "avomeri": {
       "label": "Suomenlahti (avomeri)",
       "lat": 59.973,
       "lon": 25.602,
       "status": "ok",
-      "fetched_at": "2026-12-15T22:00:49.492618+03:00",
+      "fetched_at": "2026-12-15T22:15:27.571630+03:00",
       "observations": [
         {
           "time": "2026-12-15T13:00:00+03:00",
@@ -38,7 +38,7 @@
           "period_s": 4.8,
           "dir_compass": "SW",
           "dir_deg": 222,
-          "sea_temp_c": 6.1
+          "sea_temp_c": 6.0
         },
         {
           "time": "2026-12-15T17:00:00+03:00",
@@ -65,11 +65,11 @@
           "sea_temp_c": 6.0
         },
         {
-          "time": "2026-12-15T19:30:00+03:00",
-          "height_m": 1.8,
-          "period_s": 5.6,
-          "dir_compass": "SW",
-          "dir_deg": 216,
+          "time": "2026-12-15T20:00:00+03:00",
+          "height_m": 1.9,
+          "period_s": 5.3,
+          "dir_compass": "SSW",
+          "dir_deg": 198,
           "sea_temp_c": 6.0
         }
       ]
@@ -79,7 +79,7 @@
       "lat": 60.1233,
       "lon": 24.9725,
       "status": "ok",
-      "fetched_at": "2026-12-15T22:00:49.492618+03:00",
+      "fetched_at": "2026-12-15T22:15:27.571630+03:00",
       "observations": [
         {
           "time": "2026-12-15T13:00:00+03:00",
@@ -138,11 +138,11 @@
           "sea_temp_c": 3.7
         },
         {
-          "time": "2026-12-15T19:30:00+03:00",
-          "height_m": 1.3,
-          "period_s": 5.6,
+          "time": "2026-12-15T20:00:00+03:00",
+          "height_m": 1.4,
+          "period_s": 5.3,
           "dir_compass": "S",
-          "dir_deg": 191,
+          "dir_deg": 185,
           "sea_temp_c": 3.4
         }
       ]
