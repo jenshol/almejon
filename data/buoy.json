@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T12:00:53.225488+03:00",
+  "generated_at": "2026-12-18T12:15:28.299568+03:00",
   "stations": {
     "avomeri": {
       "label": "Suomenlahti (avomeri)",
       "lat": 59.973,
       "lon": 25.602,
       "status": "ok",
-      "fetched_at": "2026-12-18T12:00:53.225488+03:00",
+      "fetched_at": "2026-12-18T12:15:28.299568+03:00",
       "observations": [
         {
           "time": "2026-12-18T03:00:00+03:00",
@@ -14,7 +14,7 @@
           "period_s": 7.4,
           "dir_compass": "WSW",
           "dir_deg": 244,
-          "sea_temp_c": 6.0
+          "sea_temp_c": 5.9
         },
         {
           "time": "2026-12-18T04:00:00+03:00",
@@ -54,7 +54,7 @@
           "period_s": 6.5,
           "dir_compass": "WSW",
           "dir_deg": 243,
-          "sea_temp_c": 5.9
+          "sea_temp_c": 6.0
         },
         {
           "time": "2026-12-18T09:00:00+03:00",
@@ -65,12 +65,12 @@
           "sea_temp_c": 6.0
         },
         {
-          "time": "2026-12-18T09:30:00+03:00",
+          "time": "2026-12-18T10:00:00+03:00",
           "height_m": 0.6,
-          "period_s": 6.3,
+          "period_s": 6.1,
           "dir_compass": "WSW",
-          "dir_deg": 244,
-          "sea_temp_c": 5.7
+          "dir_deg": 243,
+          "sea_temp_c": 5.8
         }
       ]
     },
@@ -79,7 +79,7 @@
       "lat": 60.1233,
       "lon": 24.9725,
       "status": "ok",
-      "fetched_at": "2026-12-18T12:00:53.225488+03:00",
+      "fetched_at": "2026-12-18T12:15:28.299568+03:00",
       "observations": [
         {
           "time": "2026-12-18T03:00:00+03:00",
@@ -138,11 +138,11 @@
           "sea_temp_c": 3.3
         },
         {
-          "time": "2026-12-18T09:30:00+03:00",
+          "time": "2026-12-18T10:00:00+03:00",
           "height_m": 0.3,
-          "period_s": 3.3,
-          "dir_compass": "SSW",
-          "dir_deg": 203,
+          "period_s": 3.4,
+          "dir_compass": "S",
+          "dir_deg": 181,
           "sea_temp_c": 3.3
         }
       ]
