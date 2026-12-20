@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T14:00:50.223634+03:00",
+  "generated_at": "2026-12-20T14:30:40.649110+03:00",
   "stations": {
     "avomeri": {
       "label": "Suomenlahti (avomeri)",
       "lat": 59.973,
       "lon": 25.602,
       "status": "ok",
-      "fetched_at": "2026-12-20T14:00:50.223634+03:00",
+      "fetched_at": "2026-12-20T14:30:40.649110+03:00",
       "observations": [
         {
           "time": "2026-12-20T05:00:00+03:00",
@@ -14,7 +14,7 @@
           "period_s": 3.7,
           "dir_compass": "SSE",
           "dir_deg": 159,
-          "sea_temp_c": 5.8
+          "sea_temp_c": 5.7
         },
         {
           "time": "2026-12-20T06:00:00+03:00",
@@ -30,7 +30,7 @@
           "period_s": 4.9,
           "dir_compass": "E",
           "dir_deg": 90,
-          "sea_temp_c": 5.7
+          "sea_temp_c": 5.8
         },
         {
           "time": "2026-12-20T08:00:00+03:00",
@@ -38,7 +38,7 @@
           "period_s": 5.1,
           "dir_compass": "E",
           "dir_deg": 88,
-          "sea_temp_c": 5.8
+          "sea_temp_c": 5.7
         },
         {
           "time": "2026-12-20T09:00:00+03:00",
@@ -46,7 +46,7 @@
           "period_s": 3.9,
           "dir_compass": "S",
           "dir_deg": 169,
-          "sea_temp_c": 5.7
+          "sea_temp_c": 5.8
         },
         {
           "time": "2026-12-20T10:00:00+03:00",
@@ -62,14 +62,14 @@
           "period_s": 3.7,
           "dir_compass": "S",
           "dir_deg": 177,
-          "sea_temp_c": 5.8
+          "sea_temp_c": 5.7
         },
         {
-          "time": "2026-12-20T11:30:00+03:00",
+          "time": "2026-12-20T12:00:00+03:00",
           "height_m": 0.8,
           "period_s": 3.6,
           "dir_compass": "SSE",
-          "dir_deg": 165,
+          "dir_deg": 158,
           "sea_temp_c": 5.7
         }
       ]
@@ -79,7 +79,7 @@
       "lat": 60.1233,
       "lon": 24.9725,
       "status": "ok",
-      "fetched_at": "2026-12-20T14:00:50.223634+03:00",
+      "fetched_at": "2026-12-20T14:30:40.649110+03:00",
       "observations": [
         {
           "time": "2026-12-20T05:00:00+03:00",
@@ -138,11 +138,11 @@
           "sea_temp_c": 3.2
         },
         {
-          "time": "2026-12-20T11:30:00+03:00",
+          "time": "2026-12-20T12:00:00+03:00",
           "height_m": 0.5,
-          "period_s": 3.6,
+          "period_s": 3.8,
           "dir_compass": "S",
-          "dir_deg": 181,
+          "dir_deg": 174,
           "sea_temp_c": 3.4
         }
       ]
