@@ -1,28 +1,20 @@
 {
-  "generated_at": "2026-12-23T18:30:43.573478+03:00",
+  "generated_at": "2026-12-23T18:42:04.922152+03:00",
   "stations": {
     "avomeri": {
       "label": "Suomenlahti (avomeri)",
       "lat": 59.973,
       "lon": 25.602,
       "status": "ok",
-      "fetched_at": "2026-12-23T18:30:43.573478+03:00",
+      "fetched_at": "2026-12-23T18:42:04.922152+03:00",
       "observations": [
-        {
-          "time": "2026-12-23T09:00:00+03:00",
-          "height_m": 0.5,
-          "period_s": 3.3,
-          "dir_compass": "E",
-          "dir_deg": 88,
-          "sea_temp_c": 5.5
-        },
         {
           "time": "2026-12-23T10:00:00+03:00",
           "height_m": 0.6,
           "period_s": 3.9,
           "dir_compass": "E",
           "dir_deg": 84,
-          "sea_temp_c": 5.5
+          "sea_temp_c": 5.6
         },
         {
           "time": "2026-12-23T11:00:00+03:00",
@@ -70,6 +62,14 @@
           "period_s": 4.3,
           "dir_compass": "E",
           "dir_deg": 84,
+          "sea_temp_c": 5.6
+        },
+        {
+          "time": "2026-12-23T16:30:00+03:00",
+          "height_m": 0.5,
+          "period_s": 4.2,
+          "dir_compass": "E",
+          "dir_deg": 83,
           "sea_temp_c": 5.4
         }
       ]
@@ -79,23 +79,15 @@
       "lat": 60.1233,
       "lon": 24.9725,
       "status": "ok",
-      "fetched_at": "2026-12-23T18:30:43.573478+03:00",
+      "fetched_at": "2026-12-23T18:42:04.922152+03:00",
       "observations": [
-        {
-          "time": "2026-12-23T09:00:00+03:00",
-          "height_m": 0.3,
-          "period_s": 2.4,
-          "dir_compass": "E",
-          "dir_deg": 99,
-          "sea_temp_c": 3.3
-        },
         {
           "time": "2026-12-23T10:00:00+03:00",
           "height_m": 0.3,
           "period_s": 2.6,
           "dir_compass": "E",
           "dir_deg": 101,
-          "sea_temp_c": 3.4
+          "sea_temp_c": 3.2
         },
         {
           "time": "2026-12-23T11:00:00+03:00",
@@ -111,7 +103,7 @@
           "period_s": 3.7,
           "dir_compass": "ESE",
           "dir_deg": 123,
-          "sea_temp_c": 3.2
+          "sea_temp_c": 3.4
         },
         {
           "time": "2026-12-23T13:00:00+03:00",
@@ -119,7 +111,7 @@
           "period_s": 3.2,
           "dir_compass": "SE",
           "dir_deg": 124,
-          "sea_temp_c": 3.3
+          "sea_temp_c": 3.4
         },
         {
           "time": "2026-12-23T14:00:00+03:00",
@@ -127,7 +119,7 @@
           "period_s": 4.1,
           "dir_compass": "E",
           "dir_deg": 100,
-          "sea_temp_c": 3.4
+          "sea_temp_c": 3.5
         },
         {
           "time": "2026-12-23T15:00:00+03:00",
@@ -135,7 +127,7 @@
           "period_s": 4.2,
           "dir_compass": "ESE",
           "dir_deg": 117,
-          "sea_temp_c": 3.4
+          "sea_temp_c": 3.5
         },
         {
           "time": "2026-12-23T16:00:00+03:00",
@@ -143,6 +135,14 @@
           "period_s": 4.4,
           "dir_compass": "ESE",
           "dir_deg": 110,
+          "sea_temp_c": 3.4
+        },
+        {
+          "time": "2026-12-23T16:30:00+03:00",
+          "height_m": 0.2,
+          "period_s": 4.3,
+          "dir_compass": "E",
+          "dir_deg": 95,
           "sea_temp_c": 4.0
         }
       ]
