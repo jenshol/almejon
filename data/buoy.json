@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-12-29T06:30:43.779951+03:00",
+  "generated_at": "2026-12-29T06:36:30.103630+03:00",
   "stations": {
     "avomeri": {
       "label": "Suomenlahti (avomeri)",
       "lat": 59.973,
       "lon": 25.602,
       "status": "ok",
-      "fetched_at": "2026-12-29T06:30:43.779951+03:00",
+      "fetched_at": "2026-12-29T06:36:30.103630+03:00",
       "observations": [
-        {
-          "time": "2026-12-28T21:00:00+03:00",
-          "height_m": 1.5,
-          "period_s": 4.7,
-          "dir_compass": "SSW",
-          "dir_deg": 195,
-          "sea_temp_c": 5.4
-        },
         {
           "time": "2026-12-28T22:00:00+03:00",
           "height_m": 1.5,
@@ -30,7 +22,7 @@
           "period_s": 4.9,
           "dir_compass": "SSW",
           "dir_deg": 198,
-          "sea_temp_c": 5.4
+          "sea_temp_c": 5.5
         },
         {
           "time": "2026-12-29T00:00:00+03:00",
@@ -70,6 +62,14 @@
           "period_s": 4.8,
           "dir_compass": "SSE",
           "dir_deg": 163,
+          "sea_temp_c": 5.5
+        },
+        {
+          "time": "2026-12-29T04:30:00+03:00",
+          "height_m": 1.4,
+          "period_s": 4.4,
+          "dir_compass": "SSE",
+          "dir_deg": 163,
           "sea_temp_c": 5.4
         }
       ]
@@ -79,16 +79,8 @@
       "lat": 60.1233,
       "lon": 24.9725,
       "status": "ok",
-      "fetched_at": "2026-12-29T06:30:43.779951+03:00",
+      "fetched_at": "2026-12-29T06:36:30.103630+03:00",
       "observations": [
-        {
-          "time": "2026-12-28T21:00:00+03:00",
-          "height_m": 1.0,
-          "period_s": 4.8,
-          "dir_compass": "S",
-          "dir_deg": 181,
-          "sea_temp_c": 4.2
-        },
         {
           "time": "2026-12-28T22:00:00+03:00",
           "height_m": 1.0,
@@ -143,6 +135,14 @@
           "period_s": 5.1,
           "dir_compass": "S",
           "dir_deg": 175,
+          "sea_temp_c": 4.2
+        },
+        {
+          "time": "2026-12-29T04:30:00+03:00",
+          "height_m": 1.0,
+          "period_s": 5.3,
+          "dir_compass": "S",
+          "dir_deg": 173,
           "sea_temp_c": 3.9
         }
       ]
